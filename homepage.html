@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog Tin Tức</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      body {
+        background: #f2f2f2;
+      }
+
+      .nav-bar {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        background: #4b4bd4;
+        padding: 12px 40px;
+        color: white;
+        animation: slideDown 0.6s ease;
+      }
+
+      .nav-left {
+        display: flex;
+        align-items: center;
+        gap: 40px;
+      }
+
+      .logo img {
+        width: 55px;
+        transition: 0.4s;
+      }
+
+      .menu-center {
+        display: flex;
+        gap: 30px;
+      }
+
+      .menu-item {
+        cursor: pointer;
+        font-size: 18px;
+        position: relative;
+        transition: 0.3s;
+      }
+
+      .menu-item:hover {
+        transform: translateY(-2px);
+      }
+
+      .menu-item::after {
+        content: "";
+        width: 0%;
+        height: 2px;
+        background: white;
+        position: absolute;
+        left: 0;
+        bottom: -6px;
+        transition: 0.3s;
+      }
+
+      .menu-item:hover::after {
+        width: 100%;
+      }
+
+      .container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px;
+        padding: 40px;
+      }
+
+      .card {
+        background: white;
+        border: 1px solid #ccc;
+        padding: 10px;
+        transition: 0.35s;
+        animation: fadeUp 0.8s ease;
+      }
+
+      .card:hover {
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+      }
+
+      .card-title {
+        background: #ffffff;
+        padding: 10px;
+        font-weight: bold;
+        text-align: center;
+      }
+
+      .card-content {
+        background: #fff;
+        padding: 40px 10px;
+        margin-top: 5px;
+        border: 1px solid black;
+      }
+
+      .card button {
+        padding: 8px 15px;
+        border: 1px solid #999;
+        border-radius: 4px;
+        background: white;
+        cursor: pointer;
+        transition: 0.3s;
+        display: block;
+        margin: 10px auto;
+      }
+
+      .card button:hover {
+        background: #333;
+        color: white;
+        transform: scale(1.05);
+      }
+
+      .contact {
+        margin: 40px;
+        background: white;
+        padding: 20px;
+        border: 1px solid #ccc;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="nav-bar">
+      <div class="nav-left">
+        <div class="logo">
+          <img src="/img/Artboard-2-635x635.webp" />
+        </div>
+
+        <div class="menu-center">
+          <div class="menu-item">Thể thao</div>
+          <div class="menu-item">Kinh tế</div>
+          <div class="menu-item">Giáo dục</div>
+        </div>
+      </div>
+
+      <div class="menu-item">Là Admin?</div>
+    </div>
+
+    <div class="container">
+      <div class="card">
+        <div class="card-title">Tiêu đề</div>
+        <div class="card-content">Nội dung</div>
+        <button>Xem chi tiết</button>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Tiêu đề</div>
+        <div class="card-content">Nội dung</div>
+        <button>Xem chi tiết</button>
+      </div>
+
+      <div class="card">
+        <div class="card-title">Tiêu đề</div>
+        <div class="card-content">Nội dung</div>
+        <button>Xem chi tiết</button>
+      </div>
+    </div>
+
+    <div class="contact">
+      <h3>Liên hệ</h3>
+      <p>Email: .....@gmail.com</p>
+      <p>SĐT: 0123456789</p>
+    </div>
+  </body>
+</html>
